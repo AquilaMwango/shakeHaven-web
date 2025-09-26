@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shake Haven - Premium Milkshakes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🥤 Shake Haven</h1>
+            <p class="tagline">Premium handcrafted milkshakes delivered fresh to your door</p>
+        </header>
+
+        <div class="cart-section">
+            <button type="button" class="cart-toggle" onclick="toggleCart()">
+                🛒 Cart (<span id="cart-count">0</span>) - <span id="cart-total">ZMW 0.00</span>
+            </button>
+            <div class="cart-details" id="cart-details">
+                <div id="cart-items"></div>
+                <div class="cart-actions">
+                    <button type="button" onclick="checkout()" class="checkout-btn">Checkout 🚀</button>
+                    <button type="button" onclick="clearCart()" class="clear-btn">Clear Cart 🗑️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+            <!-- Products populated by JS -->
+        </div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+</body>
+</html>
